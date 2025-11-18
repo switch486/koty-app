@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "@google-cloud/nodejs-repo-tools": "^3.3.0",
-    "mocha": "^6.1.4",
+    "mocha": "^11.7.5",
     "supertest": "^4.0.2"
   },
   "engines": {
